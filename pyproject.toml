@@ -1,0 +1,25 @@
+[project]
+name = "minecraft-height-mapper"
+version = "0.1.0"
+description = "Convert San Francisco elevation contour data into Minecraft heightmap PNG"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "shapely>=2.0.0",
+    "pyproj>=3.6.0",
+    "scipy>=1.11.0",
+    "numpy>=1.24.0",
+    "pillow>=10.0.0",
+    "click>=8.1.0",
+    "pyyaml>=6.0.0",
+]
+
+[project.scripts]
+sf-heightmap = "minecraft_height_mapper.cli:main"
+
+[tool.uv]
+package = true
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
