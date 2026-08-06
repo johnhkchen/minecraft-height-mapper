@@ -1,0 +1,26 @@
+{
+  "source_file": "data/Elevation_Contours_20251104.csv",
+  "row_count": 14151,
+  "elevation_stats": {
+    "min_elevation": -40.0,
+    "max_elevation": 915.0,
+    "mean_elevation": 230.88474312769415,
+    "median_elevation": 190.0,
+    "std_elevation": 194.0049697166385,
+    "unique_count": 192,
+    "contour_interval": 5.0,
+    "likely_unit": "feet"
+  },
+  "spatial_bounds": {
+    "min_lon": -122.51774192811126,
+    "max_lon": -122.35697916549954,
+    "min_lat": 37.69998177093996,
+    "max_lat": 37.833249213187024
+  },
+  "isoline_types": {
+    "800 - Normal": 2774,
+    "830 - Intermediate Depression": 667,
+    "810 - Depression": 244,
+    "820 - Intermediate Normal": 10466
+  }
+}
